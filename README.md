@@ -27,3 +27,6 @@
   </a>
   
 </p>
+
+<img src="generative-ai-leader-certification.png" height="80"></a>
+
