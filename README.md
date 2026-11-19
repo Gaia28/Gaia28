@@ -1,16 +1,20 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p align="left"> 
- Olá! Eu sou o Matheus  
- Sou Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas. Apaixonado por tecnologia, estou focando minha jornada na área de desenvolvimento backend, sempre buscando aprender e evoluir como dev.
+Olá, me chamo Matheus 👋
+
+Sou Técnico em Informática e estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento backend. Gosto de transformar problemas do dia a dia em soluções com código.
+Trabalho principalmente com PHP e Laravel, construindo APIs, integrações e automações — inclusive com IA aplicada e ferramentas como n8n.
+Atualmente estudando: boas práticas de backend, bancos de dados e Google Cloud (certificado Generative AI Leader).
+
+📍 Belém-PA, Brasil
+
+Stack: PHP · Laravel · Livewire · MySQL · PostgreSQL · Docker · Linux · Git
 </p>
 
-<p align="left">
-   Tecnologias: PHP | Laravel | Mysql |
-</p>
 
 <p align="left">
-   Contatos: ⤵️
+   Contatos: 
 </p>
 
 <p align="left">
