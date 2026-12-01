@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Backend%20Developer%20%C2%B7%20PHP%20%2B%20Laravel%20%F0%9F%90%98;Agentes%20de%20IA%20que%20resolvem%20problema%20real%20%F0%9F%A4%96;Comunidade%20PHP%20Bel%C3%A9m%20%C2%B7%20Ver-O-PHP%20%F0%9F%8C%B3" alt="Backend Developer · Agentes de IA · PHP Belém" /></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Backend%20Developer%20%C2%B7%20PHP%20%2B%20Laravel%20;Comunidade%20PHP%20Bel%C3%A9m%20" alt="Backend Developer · Agentes de IA · PHP Belém" /></a>
 
 <br/>
 
@@ -13,12 +13,6 @@
 <a href="https://www.linkedin.com/in/www.linkedin.com/in/matheus-gaia-819a8823a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:matheusgaia33@gmail.com"><img src="https://img.shields.io/badge/E--mail-7B5CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=gaia28&label=PROFILE+VIEWS&color=7B5CFF&style=for-the-badge" alt="Profile views" /> <img src="https://img.shields.io/github/followers/gaia28?style=for-the-badge&labelColor=0d1117&color=00FFA3&label=followers" alt="Followers" />
-
-</div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=gaia28&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
