@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=gaia28&theme=neon&role=Backend%20Developer%20%C2%B7%20AI%20Engineer&location=Bel%C3%A9m%20-%20PA%2C%20Brasil&v=readme-reference-2" width="100%" alt="DevGaia profile banner" />
+<img src="banner.svg" width="100%" alt="DevGaia profile banner" />
 
 <br/>
 
