@@ -24,13 +24,12 @@
 $gaia = new Developer(
     name:      'DevGaia',
     role:      'Backend Developer · AI Engineer',
-    company:   'Gaia IT Solutions',
     location:  'Belém - PA, Brasil 🌳',
     stack:     ['PHP', 'Laravel', 'Livewire', 'MySQL', 'Python', 'Docker'],
     focus:     ['APIs REST', 'Agentes de IA', 'RAG', 'Automação', 'Self-hosting'],
     community: 'PHP Belém · Ver-O-PHP',
-    studying:  ['ADS', 'GitHub Foundations (GH-900)', 'Google Cloud Gen AI Leader'],
-    mantra:    'Resolver o problema real primeiro, deixar bonito depois 🚀',
+    studying:  ['ADS', 'Google Cloud Gen AI Leader'],
+    mantra:    'Resolver o problema real primeiro, deixar bonito depois ',
 );
 ```
 
